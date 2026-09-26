@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>AI Yan Panel</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header>
+    <div class="tabs">
+      <button class="tab" data-site="chatgpt">ChatGPT</button>
+      <button class="tab" data-site="perplexity">Perplexity</button>
+    </div>
+    <div class="actions">
+      <button id="reload" title="Yenile">&#x21bb;</button>
+      <button id="newtab" title="Yeni sekmede aç">&#x2197;</button>
+    </div>
+  </header>
+
+  <main>
+    <iframe id="frame-chatgpt" data-site="chatgpt" allow="clipboard-read; clipboard-write; microphone"></iframe>
+    <iframe id="frame-perplexity" data-site="perplexity" allow="clipboard-read; clipboard-write; microphone"></iframe>
+  </main>
+
+  <footer>
+    <div class="options">
+      <label><input type="checkbox" id="include-page" checked> Sayfa içeriğini ekle</label>
+      <button type="button" id="summarize" title="Açık sayfayı Türkçe özetle">Türkçe özetle</button>
+      <span id="status"></span>
+    </div>
+    <form id="ask">
+      <textarea id="question" rows="5" placeholder="Bu sayfa hakkında sor... (Enter: gönder, Shift+Enter: yeni satır)"></textarea>
+      <button type="submit" id="send">Sor</button>
+    </form>
+  </footer>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
